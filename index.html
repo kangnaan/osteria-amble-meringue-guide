@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오스테리아앰블 머랭롤 촬영 가이드</title>
+<meta name="claude:search" content="오스테리아앰블 추가 메뉴인 발로나초코 딸기폭탄 모찌 머랭롤의 릴스 촬영 가이드. 썸네일 문구와 소구점, 장면 1~9 순서별 예시 영상과 촬영 포인트·자막 예시, 마지막 매장 CTA 사진을 차례로 보여준다. 인플루언서용 숏폼 촬영 가이드라인, 콘티.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf6,#140c09);--ink:light-dark(#2a1610,#f6ece6);--sub:light-dark(#7a5d52,#bba398);--choc:#3b1d13;--red:light-dark(#e0263f,#ff5a6e);--card:light-dark(#ffffff,#21140f);--line:light-dark(#f0e2da,#3a2720);--pink:light-dark(#ffe3e7,#3d1820)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2,.thumb{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.08}
+header{background:var(--choc);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,48px);align-items:center}
+.brand{font-size:15px;opacity:.8;margin:0 0 10px}
+h1{font-size:clamp(34px,5.6vw,52px);margin:0 0 16px}
+h1 em{font-style:normal;color:#ff8394}
+.hero p{margin:0;opacity:.9;max-width:52ch}
+.hero video{width:100%;max-width:320px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;display:block;margin-inline:auto;background:#000}
+.refs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.refbtn{display:inline-block;background:#ff8394;color:#3b1d13;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:12px}
+.refbtn:hover{background:#fff}
+.thumbbox{margin-top:16px;background:#fff;color:var(--choc);border-radius:14px;padding:16px 18px;max-width:420px}
+.thumbbox small{display:block;font-size:13px;color:#8a6a5e;margin-bottom:4px}
+.thumb{font-size:clamp(26px,3.6vw,34px)}
+.thumb span{color:#e0263f}
+h2{font-size:clamp(28px,4vw,38px);margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 24px}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.points li{background:var(--pink);border-radius:14px;padding:16px;font-weight:700;font-size:17px}
+.points li b{display:block;font:400 26px/1 "Black Han Sans",sans-serif;color:var(--red);margin-bottom:8px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 24px;padding:0;list-style:none}
+.flow li{font-size:14px;padding:4px 10px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.sc video,.sc img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.sc .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px}
+.no{display:flex;justify-content:space-between;align-items:baseline}
+.no b{font:400 22px "Black Han Sans",sans-serif}
+.no span{font-size:14px;color:var(--sub)}
+.sc h3{margin:0;font-size:17px}
+.sc p{margin:0;font-size:15px;color:var(--sub)}
+.cap{background:var(--choc);color:#fff;border-radius:10px;padding:8px 12px;font-weight:700;font-size:15px}
+.cap::before{content:"자막 ";font-weight:400;opacity:.7;font-size:13px}
+.tag{align-self:flex-start;font-size:13px;padding:1px 8px;border-radius:9px;background:var(--pink);color:var(--ink)}
+.cta{background:var(--red);color:#fff}
+.cta .lead{color:#fff;opacity:.9}
+.cta .scenes .sc{background:#fff;color:var(--choc);border:0}
+.cta .sc p{color:#7a5d52}
+.end{margin-top:28px;background:#fff;color:var(--choc);border-radius:16px;padding:22px;text-align:center}
+.end .thumb{font-size:clamp(28px,4.4vw,40px)}
+ul.notes{margin:0;padding-left:20px;color:var(--sub)}
+ul.notes li{margin:4px 0}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero video{max-width:260px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap hero">
+<div>
+<p class="brand">오스테리아앰블 · 추가 메뉴 릴스 촬영 가이드</p>
+<h1>국내최초 발로나초코<br><em>딸기폭탄 모찌 머랭롤</em></h1>
+<p>장면 1부터 9까지 순서대로 찍고, 마지막에 매장 컷으로 마무리해요. 아래 영상은 분위기를 보여주는 레퍼런스 예시이고, 실제 촬영은 오스테리아앰블 매장과 메뉴로 해 주세요.</p>
+<div class="refs"><a class="refbtn" href="https://www.instagram.com/reels/DhJ5kXIo6G1/" target="_blank" rel="noopener">▶ 레퍼런스 1 · 머랭롤</a><a class="refbtn" href="https://www.instagram.com/p/DfbDqQGzzdU/" target="_blank" rel="noopener">▶ 레퍼런스 2 · 모찌 늘리기</a><a class="refbtn" href="https://www.instagram.com/p/DfuP2UHgru3/" target="_blank" rel="noopener">▶ 레퍼런스 3 · 딸기모찌</a></div>
+<div class="thumbbox"><small>썸네일 문구</small><div class="thumb">국내최초 발로나초코<br><span>딸기폭탄</span> 모찌 머랭롤</div></div>
+</div>
+<video src="v/s3.mp4" poster="v/s3.jpg" autoplay muted loop playsinline aria-label="머랭롤을 찢어 초코모찌가 늘어나는 예시 장면"></video>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>꼭 들어가야 할 소구점</h2>
+<p class="lead">자막이나 내레이션으로 아래 여섯 가지가 모두 나와야 해요.</p>
+<ol class="points" id="points"></ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>장면 순서</h2>
+<p class="lead">총 약 35초 + 매장 CTA. 장면마다 예시 영상과 찍을 것, 자막 예시를 적어 뒀어요.</p>
+<ul class="flow" id="flow"></ul>
+<div class="scenes" id="scenes"></div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+<h2>마지막 · 매장 CTA</h2>
+<p class="lead">장면 9 다음에 매장 컷 3개를 이어 붙여요. 메뉴만이 아니라 매장과 다른 메뉴까지 보여주는 구간이에요.</p>
+<div class="scenes" id="ctas"></div>
+<div class="end"><small style="color:#8a6a5e">마지막 자막</small><div class="thumb">연말연초 약속으로 꼭 가봐</div></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>촬영할 때 확인할 것</h2>
+<ul class="notes">
+<li>썸네일(첫 장면)에 "국내최초 발로나초코 딸기폭탄 모찌 머랭롤" 문구를 크게 넣어 주세요.</li>
+<li>초코모찌가 늘어나는 장면(3·5·9)은 가장 중요한 컷이에요. 천천히, 끊기지 않게 길게 늘려 주세요.</li>
+<li>단면 컷(4·8)에서는 딸기가 통으로 들어간 게 잘 보이게 가까이서 찍어 주세요.</li>
+<li>예시 영상 중 일부는 다른 매장 영상이에요. 구도와 흐름만 참고하고, 화면에는 오스테리아앰블 메뉴와 매장만 나오게 해 주세요.</li>
+<li>마지막은 "매장도 예쁘고 다른 메뉴도 퀄리티 좋다, 연말연초 약속으로 꼭 가봐"로 끝내 주세요.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const P=["발로나 초코크림","매일 만드는 초코모찌","라즈베리잼","딸기가 통으로","매장도 예쁘고 다른 메뉴도 퀄리티 좋다","연말연초 약속으로 꼭 가봐"];
+document.getElementById('points').innerHTML=P.map((p,i)=>`<li><b>${i+1}</b>${p}</li>`).join('');
+const S=[
+[1,"1.7초","초코모찌 시트 덮기","딸기를 줄지어 올린 머랭 위에 초코모찌 시트를 덮는 장면. 썸네일 문구를 얹는 첫 컷이에요.","국내최초 발로나초코 딸기폭탄 모찌 머랭롤","썸네일"],
+[2,"2초","돌돌 말기","종이를 잡고 머랭롤을 한 번에 마는 장면.",""],
+[3,"6초","찢어서 늘리기","양손으로 롤을 찢어 초코모찌가 길게 늘어나고 통딸기가 보이는 장면.","","핵심 컷"],
+[4,"1초","단면 보여주기","접시 위 단면을 손으로 살짝 돌려 보여주기.",""],
+[5,"4초","초코모찌 늘리기","초코모찌를 붓고 양손으로 늘리는 장면.","초코모찌는 매일 직접 만들어요","핵심 컷"],
+[6,"9초","만드는 과정","시트에 라즈베리잼, 발로나 초코크림을 바르고 통딸기를 올리는 과정.","라즈베리잼 + 발로나 초코크림 + 통딸기"],
+[7,"1.7초","시트 덮기 (다시)","그 위에 초코모찌 시트를 덮는 장면. 장면 1과 같은 구도예요.","그 위에 초코모찌를 덮고"],
+[8,"4초","썰어서 단면","말아 둔 롤을 썰어 딸기 가득한 단면을 보여주기.","썰면 딸기 폭탄"],
+[9,"6초","매장에서 찢기","매장 테이블에서 롤을 반으로 찢어 초코가 늘어나는 장면. 뒤로 매장이 보이게.","","핵심 컷"]
+];
+document.getElementById('flow').innerHTML=S.map(s=>`<li>${s[0]} ${s[2]}</li>`).join('')+'<li>매장 CTA</li>';
+document.getElementById('scenes').innerHTML=S.map(s=>`<article class="sc">
+<video src="v/s${s[0]}.mp4" poster="v/s${s[0]}.jpg" autoplay muted loop playsinline preload="metadata" aria-label="장면 ${s[0]} 예시 영상"></video>
+<div class="body"><div class="no"><b>장면 ${s[0]}</b><span>${s[1]}</span></div>
+${s[5]?`<span class="tag">${s[5]}</span>`:''}
+<h3>${s[2]}</h3><p>${s[3]}</p>${s[4]?`<div class="cap">${s[4]}</div>`:''}</div></article>`).join('');
+const C=[
+["cta1","다른 메뉴도 전부 퀄리티","스테이크 샐러드, 파에야, 무화과 피자, 카나페에 와인까지 한 테이블에.","다른 메뉴도 퀄리티 좋다"],
+["cta2","예쁜 매장 안","민트 의자와 바 좌석이 보이는 매장 내부.","매장도 예뻐요"],
+["cta3","저녁 매장 외관","불 켜진 코너 매장 외관과 크리스마스 트리.","연말연초 약속으로 꼭 가봐"]
+];
+document.getElementById('ctas').innerHTML=C.map((c,i)=>`<article class="sc"><img src="img/${c[0]}.jpg" alt="${c[1]}" loading="lazy" style="aspect-ratio:4/5">
+<div class="body"><div class="no"><b>CTA ${i+1}</b></div><h3>${c[1]}</h3><p>${c[2]}</p><div class="cap">${c[3]}</div></div></article>`).join('');
+}
+</script>
+</body>
+</html>
